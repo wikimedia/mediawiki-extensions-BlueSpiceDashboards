@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-dashboards-desc": "ورتن آلیاں تے منتظماں کیتے ڈیش بورڈ ݙیندی ہے",
+	"bs-specialadmindashboard-label": "ڈیش بورڈ",
+	"bs-dashboards-addportlet": "پورٹلٹ رلاؤ",
+	"bs-dashboards-portlets": "پورٹلٹ",
+	"prefs-dashboards": "ڈیش بورڈز",
+	"bs-dashboards-pref-userdashboardonlogo": "سائٹ دا لوگو ورتن آلے دے ڈیش بورڈ نال جُڑدے",
+	"admindashboard": "منتظم ڈیش بورڈ",
+	"userdashboard": "صارف ڈیش بورڈ",
+	"bs-dashboard-userportlet-calendar-title": "کیلنڈر",
+	"bs-dashboard-userportlet-calendar-description": "کیلنڈر",
+	"bs-dashboard-userportlet-wikipage-title": "وکی صفحہ",
+	"bs-dashboard-userportlet-wikipage-description": "وِجٹ دی وضاحت کیتے وکی صفحہ ورتو",
+	"bs-dashboard-userportlet-wikipage-wiki-article": "وکی صفحہ",
+	"apihelp-bs-dashboard-task-param-dc": "کیش کنٹرول پیرامیٹر۔ ExtJS ورتیندے۔",
+	"apihelp-bs-dashboards-store-summary": "سارے موجود پورٹلٹ درج کریندی ہے",
+	"apihelp-bs-dashboards-tasks-summary": "ڈیش بورڈ کنفگریشن محفوظ کریندی ہے",
+	"apihelp-bs-dashboards-widgets-tasks-summary": "کجھ ڈیش بورڈ وِجٹاں دا مواد واپس کریندی ہے",
+	"action-dashboards-viewspecialpage-userdashboard": "خاص صفحہ \"{{int:userdashboard}}\" ݙیکھو",
+	"right-dashboards-viewspecialpage-userdashboard": "خاص صفحے [[Special:UserDashboard]] تئیں رسائی"
+}
